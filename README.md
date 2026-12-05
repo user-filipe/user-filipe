@@ -32,8 +32,17 @@ No tempo livre, desenvolvo jogos e trabalho na minha própria engine em C.
 
 ## Áreas de atuação
 
-- ![Full Stack](https://img.shields.io/badge/Full%20Stack-245A81?style=for-the-badge) — interfaces, APIs e bancos de dados.
-- ![Cloud Infrastructure](https://img.shields.io/badge/Cloud%20Infrastructure-385387?style=for-the-badge) — infraestrutura em nuvem para aplicações e serviços.
-- ![AI Engineer](https://img.shields.io/badge/AI%20Engineer-68458C?style=for-the-badge) — integração de recursos de IA em aplicações.
-- ![DevOps](https://img.shields.io/badge/DevOps-22675D?style=for-the-badge) — automação, conteinerização e entrega de software.
-- ![Desenvolvimento de jogos](https://img.shields.io/badge/Desenvolvimento%20de%20Jogos-5E427E?style=for-the-badge) — projetos pessoais com Unreal Engine e minha própria engine em C.
+![Full Stack](https://img.shields.io/badge/Full%20Stack-245A81?style=for-the-badge)\
+interfaces, APIs e bancos de dados.
+
+![Cloud Infrastructure](https://img.shields.io/badge/Cloud%20Infrastructure-385387?style=for-the-badge)\
+infraestrutura em nuvem para aplicações e serviços.
+
+![AI Engineer](https://img.shields.io/badge/AI%20Engineer-68458C?style=for-the-badge)\
+integração de recursos de IA em aplicações.
+
+![DevOps](https://img.shields.io/badge/DevOps-22675D?style=for-the-badge)\
+automação, conteinerização e entrega de software.
+
+![Desenvolvimento de jogos](https://img.shields.io/badge/Desenvolvimento%20de%20Jogos-5E427E?style=for-the-badge)\
+projetos pessoais com Unreal Engine e minha própria engine em C.
